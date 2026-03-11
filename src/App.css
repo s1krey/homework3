@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+}
+
+.app{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+
+  background: linear-gradient(135deg, #0a0e27 0%, #1a0e42 25%, #0f2854 50%, #1a0e42 75%, #0a0e27 100%);
+}
+
+.app::before{
+  content:'';
+  position:absolute;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+  background-image:
+    radial-gradient(1px 1px at 5% 10%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 15% 20%, #fff, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 25% 30%, #eee, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 35% 40%, #ddd, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 45% 50%, #fff, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 55% 15%, #ffd, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 65% 25%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 75% 35%, #eee, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 85% 45%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 95% 55%, #fdd, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 10% 65%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 20% 75%, #eee, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 30% 85%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 40% 95%, #ffd, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 50% 5%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 60% 15%, #eee, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 70% 25%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 80% 35%, #ddd, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 90% 45%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 25% 55%, #ffd, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 35% 65%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 45% 75%, #eee, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 55% 85%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 65% 95%, #fdd, rgba(0,0,0,0));
+  background-repeat:repeat;
+  background-size:200% 200%;
+  
+  animation:twinkling 5s ease-in-out infinite, drift 20s linear infinite;
+  pointer-events:none;
+}
+
+.app::after{
+  content:'';
+  position:absolute;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+  background-image:
+    radial-gradient(1px 1px at 5% 5%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 15% 15%, #fff, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 25% 25%, #eee, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 35% 35%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 45% 45%, #ffd, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 55% 55%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 65% 65%, #eee, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 75% 75%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 85% 85%, #fdd, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 95% 95%, #fff, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 10% 80%, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 20% 60%, #ffd, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 30% 40%, #eee, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 40% 20%, #fff, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 50% 10%, #fdd, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 60% 30%, #fff, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 70% 50%, #eee, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 80% 70%, #fff, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 90% 90%, #ffd, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 15% 85%, #fff, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 25% 65%, #eee, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 35% 45%, #fff, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 45% 25%, #fdd, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 55% 5%, #fff, rgba(0,0,0,0));
+    
+  background-repeat:repeat;
+  background-size:250% 250%;
+  
+  animation:twinkling 7s ease-in-out infinite reverse, drift 30s linear infinite reverse;
+  pointer-events:none;
+  opacity:0.8;
+}
+
+.profile{
+  position:relative;
+  z-index:10;
+}
+
+.task-switch{
+  position:absolute;
+  top:20px;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  padding:4px;
+  border-radius:6px;
+  z-index:11;
+}
+
+.task-switch button{
+  padding:6px 12px;
+  border:none;
+  border-radius:4px;
+  background:rgba(255,255,255,0.1);
+  color:white;
+  cursor:pointer;
+  font-size:14px;
+  transition:background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 0 5px rgba(0,255,255,0.5);
+}
+
+.task-switch button.active{
+  background:rgba(0,255,255,0.2);
+  box-shadow: 0 0 10px rgba(0,255,255,0.7), 0 0 20px rgba(255,0,200,0.5);
+}
+
+.task-switch button:hover{
+  background:rgba(255,255,255,0.2);
+}
+
+@keyframes twinkling{
+  0%, 100%{opacity:0.3;}
+  50%{opacity:1;}
+}
+
+@keyframes drift{
+  0%{background-position:0% 0%;}
+  100%{background-position:100% 100%;}
+}

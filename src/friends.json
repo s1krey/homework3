@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "name": "Alice",
+    "avatar": "https://via.placeholder.com/48/00ffff/000000?text=A",
+    "isOnline": true
+  },
+  {
+    "id": "2",
+    "name": "Bob",
+    "avatar": "https://via.placeholder.com/48/ff00cc/000000?text=B",
+    "isOnline": false
+  },
+  {
+    "id": "3",
+    "name": "Carol",
+    "avatar": "https://via.placeholder.com/48/00ff00/000000?text=C",
+    "isOnline": true
+  }
+]

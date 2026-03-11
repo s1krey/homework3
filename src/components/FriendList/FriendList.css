@@ -1,0 +1,62 @@
+.friend-list {
+  width: 340px;
+  margin-top: 30px;
+  padding: 10px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  list-style: none;
+  margin: 0 auto;
+  color: white;
+
+  box-shadow:
+    0 0 25px rgba(0,255,255,0.4),
+    0 0 50px rgba(255,0,200,0.3);
+  transition: 0.3s;
+}
+
+.friend-list:hover {
+  transform: scale(1.02);
+  box-shadow:
+    0 0 35px rgba(0,255,255,0.6),
+    0 0 70px rgba(255,0,200,0.5);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background: rgba(0,0,0,0.2);
+  transition: 0.2s;
+}
+
+.item:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.status {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.status.online {
+  background: #00ff00;
+}
+
+.status.offline {
+  background: #ff0000;
+}
+
+.avatar {
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.name {
+  font-size: 14px;
+}
