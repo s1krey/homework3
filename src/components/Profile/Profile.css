@@ -105,4 +105,48 @@
 .quantity{
   font-weight:600;
   font-size:18px;
+  display: inline-block;
+  transition: all 0.1s ease;
+}
+
+/* Анимация прокрутки вверх (подписчики увеличиваются) */
+@keyframes countUp {
+  0% {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Анимация прокрутки вниз (подписчики уменьшаются) */
+@keyframes countDown {
+  0% {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.quantity.animate-count-up {
+  animation: countUp 0.6s ease-out;
+  color: #00ff88;
+  text-shadow: 0 0 10px rgba(0, 255, 136, 0.8);
+}
+
+.quantity.animate-count-down {
+  animation: countDown 0.6s ease-out;
+  color: #ff6b6b;
+  text-shadow: 0 0 10px rgba(255, 107, 107, 0.8);
 }

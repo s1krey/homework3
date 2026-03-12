@@ -2,19 +2,19 @@
   {
     "id": "1",
     "name": "Alice",
-    "avatar": "https://via.placeholder.com/48/00ffff/000000?text=A",
+    "avatar": "./girl1.jpg",
     "isOnline": true
   },
   {
     "id": "2",
     "name": "Bob",
-    "avatar": "https://via.placeholder.com/48/ff00cc/000000?text=B",
+    "avatar": "./boy1.jpg",
     "isOnline": false
   },
   {
     "id": "3",
     "name": "Carol",
-    "avatar": "https://via.placeholder.com/48/00ff00/000000?text=C",
+    "avatar": "./boy2.jpg",
     "isOnline": true
   }
 ]

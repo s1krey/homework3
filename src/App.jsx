@@ -14,12 +14,10 @@ function App() {
   const [stats, setStats] = useState(user.stats);
   const [activeTask, setActiveTask] = useState(null);
 
-  useEffect(() => {
-
+  const fetchTikTokData = () => {
     fetch("http://localhost:5000/tiktok")
       .then(res => res.json())
       .then(data => {
-
         setStats({
           followers: data.followers || user.stats.followers,
           views: user.stats.views,
@@ -28,10 +26,17 @@ function App() {
 
       })
       .catch(err => {
-        console.log(err);
         setStats(user.stats);
       });
+  };
 
+  useEffect(() => {
+    fetchTikTokData();
+
+    const interval = setInterval(() => {
+      fetchTikTokData();
+    }, 3000);
+    return () => clearInterval(interval);
   }, []);
 
   return (

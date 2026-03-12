@@ -1,17 +1,16 @@
 .friend-list {
   width: 340px;
-  margin-top: 30px;
+  margin-top: 60px;
   padding: 10px;
   border-radius: 15px;
   background: rgba(255,255,255,0.05);
   backdrop-filter: blur(15px);
   list-style: none;
-  margin: 0 auto;
   color: white;
 
   box-shadow:
     0 0 25px rgba(0,255,255,0.4),
-    0 0 50px rgba(255,0,200,0.3);
+    0 0 45px rgba(255,0,200,0.3);
   transition: 0.3s;
 }
 
@@ -41,6 +40,7 @@
   height: 12px;
   border-radius: 50%;
   margin-right: 12px;
+  margin-bottom: 20px;
   flex-shrink: 0;
 }
 
@@ -59,4 +59,36 @@
 
 .name {
   font-size: 14px;
+  flex-grow: 1;
+}
+
+.follow-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #00ff88, #00cc66);
+  color: #000;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.follow-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 255, 136, 0.6);
+}
+
+.follow-btn:active {
+  transform: scale(0.95);
+}
+
+.follow-btn.following {
+  background: linear-gradient(135deg, #ff6b6b, #ff4444);
+  color: #fff;
+}
+
+.follow-btn.following:hover {
+  box-shadow: 0 0 15px rgba(255, 75, 75, 0.6);
 }
